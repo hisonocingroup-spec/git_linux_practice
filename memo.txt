@@ -1,0 +1,2 @@
+todat: Linux コマンドとGitを練習した
+next: pushしてＰＲを作成する

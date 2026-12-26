@@ -1,0 +1,5 @@
+
+name: Haruka Isono
+favorite_language: Java
+goal: GitHubでPRを作れるようになる                                                                                 4,42-33 All
+
